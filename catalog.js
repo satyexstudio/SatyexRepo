@@ -224,13 +224,13 @@ export const PORTFOLIO_ITEMS = [
   {
     id: 'web_client_1',
     title: 'Sandipani Nateran',
-    category: 'Web Development',
+    category: 'web development',
     subFilter: 'Business Website', // ya 'Portfolio' / 'Fullstack'
     metric: '₹499 • WEB-03', // jo package match kare
     description: 'Responsive website built with modern UI, fast load speed, and live deployment.',
     youtubeId: null,
     instagramUrl: null,
-    imageUrl:  /assets/client-web-1.jpg,
+    imageUrl: '/assets/client-web-1.jpg',
     liveUrl: 'https://sandipani-nateran.vercel.app', // apni live website ka URL
     deliverables: ['Responsive UI', 'Custom Sections', 'Vercel Hosting'],
     turnaround: '2 - 4 Days'
