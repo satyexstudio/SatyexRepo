@@ -220,7 +220,7 @@ export const PORTFOLIO_ITEMS = [
     imageUrl: null,
     deliverables: ['PNG + Hi-Res JPG', 'YT & IG Banner', 'Vector Identity'],
     turnaround: '2 - 4 Days'
-  }
+  },
   {
     id: 'web_client_1',
     title: 'Sandipani Nateran',
