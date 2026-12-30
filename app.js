@@ -458,7 +458,7 @@ function renderPricing() {
 
 // ---------- PORTFOLIO ----------
 function renderPortfolio() {
-  const filters = ['All', 'Video Editing', 'Thumbnail Design', 'Graphic Design'];
+  const filters = ['All', 'web development', 'Video Editing', 'Thumbnail Design', 'Graphic Design'];
   const items = state.workFilter === 'All'
     ? PORTFOLIO_ITEMS
     : PORTFOLIO_ITEMS.filter((i) => i.category === state.workFilter);
