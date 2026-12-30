@@ -1165,7 +1165,7 @@ function renderModal() {
     box.appendChild(el('div', { className: 'stack-md' }, [
       el('div', { className: 'row-between' }, [
         el('h3', { text: item.title }),
-        el('button', { className: 'icon-btn', onClick: closeModal }, icon('fa-solid fa-xmark'))
+        el('button', { className: 'icon-btn', onClick: closeModal, 'aria-label': 'Close modal' }, icon('fa-solid fa-xmark'))
       ]),
       item.youtubeId
         ? el('iframe', {
@@ -1174,8 +1174,22 @@ function renderModal() {
             allowfullscreen: '',
             style: { width: '100%', aspectRatio: '16 / 9', borderRadius: '14px', border: '1px solid var(--border-subtle)' }
           })
-        : el('div', { className: 'card', style: { textAlign: 'center', padding: '26px' } }, item.metric),
+        : item.imageUrl
+          ? el('img', {
+              src: item.imageUrl,
+              alt: item.title,
+              style: { width: '100%', borderRadius: '14px', border: '1px solid var(--border-subtle)', objectFit: 'cover', maxHeight: '300px' }
+            })
+          : el('div', { className: 'card', style: { textAlign: 'center', padding: '26px' } }, item.metric),
       el('p', { className: 'muted text-sm', text: item.description }),
+      item.liveUrl
+        ? el('a', {
+            href: item.liveUrl,
+            target: '_blank',
+            rel: 'noopener noreferrer',
+            className: 'btn btn-outline'
+          }, [icon('fa-solid fa-arrow-up-right-from-square'), 'Visit Live Website'])
+        : null,
       el('button', { className: 'btn btn-cloud', onClick: () => { closeModal(); quickWhatsAppBook(`${item.category} • ${item.title}`, item.description, `Hi SatyexStudio! Interested in '${item.title}'`); } }, 'Book This Style')
     ]));
   }
