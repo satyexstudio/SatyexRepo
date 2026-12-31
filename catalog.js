@@ -192,7 +192,7 @@ export const PORTFOLIO_ITEMS = [
     youtubeId: null,
     instagramUrl: null,
     imageUrl: null,
-    null: ['HD Export', 'Subject Cutout', 'Mobile Check'],
+    deliverables: ['HD Export', 'Subject Cutout', 'Mobile Check'],
     turnaround: '12 - 24 Hours'
   },
   {
