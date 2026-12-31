@@ -154,7 +154,7 @@ export const PORTFOLIO_ITEMS = [
     metric: 'From ₹99 • VID-01',
     description: 'Punchy 3-second visual hook, kinetic typography, SFX risers, and beat-synced cuts crafted for reels & shorts.',
     youtubeId: null,
-    instagramUrl: null, // Paste Instagram Reel URL here (e.g. https://www.instagram.com/reel/CODE/)
+    instagramUrl: 'https://www.instagram.com/reel/DcFj3lLxIRo9m0opHc2Zw0ETh0kv_BJt6AbYKI0/?bqrl=N2VwcTI0cnU4c2Vw', // Paste Instagram Reel URL here (e.g. https://www.instagram.com/reel/CODE/)
     deliverables: ['1080p Vertical Export', 'Beat Sync & SFX', 'Text Animations'],
     turnaround: '24 Hours'
   },
@@ -166,7 +166,7 @@ export const PORTFOLIO_ITEMS = [
     metric: '₹500 • VID-03',
     description: 'Full YouTube/vlog/explainer editing with cuts, zooms, B-roll integration, audio cleanup, music, and lower thirds.',
     youtubeId: null,
-    instagramUrl: null, // Paste Instagram Reel URL here (e.g. https://www.instagram.com/reel/CODE/)
+    instagramUrl: 'https://www.instagram.com/reel/DfeJJ29tK6Be5CNhVK1jBRyqmWrn6tCPG4a3Gs0/?hvrq=end5cjBnYzR5OWN5', // Paste Instagram Reel URL here (e.g. https://www.instagram.com/reel/CODE/)
     deliverables: ['Up to 30 mins / video', 'B-Roll & Audio', 'Lower Thirds 1080p'],
     turnaround: '3 - 5 Days'
   },
@@ -178,7 +178,7 @@ export const PORTFOLIO_ITEMS = [
     metric: '₹350 VFX • ₹1,000 Film',
     description: 'Velocity time-remapping, beat-synced shakes, glow/blur VFX (VID-04), or full 4-hour cinema assembly (VID-05).',
     youtubeId: null,
-    instagramUrl: null, // Paste Instagram Reel URL here (e.g. https://www.instagram.com/reel/CODE/)
+    instagramUrl: 'https://www.instagram.com/share/JbxihNQXa', // Paste Instagram Reel URL here (e.g. https://www.instagram.com/reel/CODE/)
     deliverables: ['Velocity & Glow VFX', 'Color Grading', 'Sound Mixing'],
     turnaround: '2 - 10 Days'
   },
@@ -191,8 +191,8 @@ export const PORTFOLIO_ITEMS = [
     description: 'High-CTR layout, subject cutout, lighting depth, and bold typography at 1280x720 / 1920x1080.',
     youtubeId: null,
     instagramUrl: null,
-    imageUrl: null,
-    deliverables: ['HD Export', 'Subject Cutout', 'Mobile Check'],
+    imageUrl: nullagramUrl,
+    null: ['HD Export', 'Subject Cutout', 'Mobile Check'],
     turnaround: '12 - 24 Hours'
   },
   {
@@ -217,7 +217,7 @@ export const PORTFOLIO_ITEMS = [
     description: 'Custom vector logo (transparent PNG + high-res JPG) paired with YouTube & Instagram profile/banner graphics.',
     youtubeId: null,
     instagramUrl: null,
-    imageUrl: null,
+    imageUrl: '/assets/satyex-logo.jpg',
     deliverables: ['PNG + Hi-Res JPG', 'YT & IG Banner', 'Vector Identity'],
     turnaround: '2 - 4 Days'
   },
