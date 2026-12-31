@@ -1160,8 +1160,12 @@ function renderModal() {
         text: 'Sign Out'
       })
     ]));
-  } else if (state.modal.type === 'preview') {
+    } else if (state.modal.type === 'preview') {
     const item = state.modal.item;
+    const igUrl = item.instagramUrl ? String(item.instagramUrl).trim() : '';
+    const liveUrl = item.liveUrl ? String(item.liveUrl).trim() : '';
+    const imgUrl = item.imageUrl ? String(item.imageUrl).trim() : '';
+
     box.appendChild(el('div', { className: 'stack-md' }, [
       el('div', { className: 'row-between' }, [
         el('h3', { text: item.title }),
@@ -1174,17 +1178,25 @@ function renderModal() {
             allowfullscreen: '',
             style: { width: '100%', aspectRatio: '16 / 9', borderRadius: '14px', border: '1px solid var(--border-subtle)' }
           })
-        : item.imageUrl
+        : imgUrl
           ? el('img', {
-              src: item.imageUrl,
+              src: imgUrl,
               alt: item.title,
               style: { width: '100%', borderRadius: '14px', border: '1px solid var(--border-subtle)', objectFit: 'cover', maxHeight: '300px' }
             })
           : el('div', { className: 'card', style: { textAlign: 'center', padding: '26px' } }, item.metric),
       el('p', { className: 'muted text-sm', text: item.description }),
-      item.liveUrl
+      igUrl
         ? el('a', {
-            href: item.liveUrl,
+            href: igUrl,
+            target: '_blank',
+            rel: 'noopener noreferrer',
+            className: 'btn btn-outline'
+          }, [icon('fa-brands fa-instagram'), 'Watch Reel on Instagram'])
+        : null,
+      liveUrl
+        ? el('a', {
+            href: liveUrl,
             target: '_blank',
             rel: 'noopener noreferrer',
             className: 'btn btn-outline'
